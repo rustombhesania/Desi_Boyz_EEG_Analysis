@@ -1,0 +1,10 @@
+STATISTICAL RESULTS — Desi_Boyz EEG Project
+N = 22 subjects
+
+Theta (4-8 Hz), 250-400ms post-feedback — paired t-test Loss vs Win:
+  Mean difference (Loss - Win): -0.0036
+  t(21) = -0.150, p = 0.8821
+
+Beta (15-20 Hz), 50-250ms post-feedback — paired t-test Loss vs Win:
+  Mean difference (Loss - Win): -0.0018
+  t(21) = -0.097, p = 0.9240
